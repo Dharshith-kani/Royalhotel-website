@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* BODY */
+body {
+    font-family: "Poppins", sans-serif;
+    background: hsl(0, 0%, 100%);
+    color: #3A2A22;
+    padding-top: 70px; 
+}
+
+/* NAVBAR */
+.navbar {
+    height: 70px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 80px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+      overflow: hidden;
+}
+
+
+.navbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, #dedbdb, transparent);
+  transform: translateX(-100%);
+  animation: sweep 2.2s ease forwards;
+}
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #444;
+}
+
+.navbar nav a:hover {
+    color: #f5b400;
+}
+
+
+.payment-wrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-card {
+  width: 420px;
+  padding: 40px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 25px 60px rgba(0,0,0,.15);
+  animation: slideUp 1s ease;
+}
+
+.payment-card h2 {
+  text-align: center;
+  color: #8b6f3d;
+  margin-bottom: 30px;
+}
+
+.payment-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-gold {
+  display: block;
+  text-align: center;
+  padding: 14px;
+  background: linear-gradient(135deg,#b69c47,#f5d76e);
+  border-radius: 40px;
+  text-decoration: none;
+  color: #000;
+}
+
+
+
+  /* FOOTER */
+
+
+.hotel-footer {
+  background: linear-gradient(180deg, #2b140d, #965743);
+  color: #e6d6b8;
+  padding: 20px 10% 30px;
+  margin-top: 40px;
+  animation: footerFade 1s ease;
+     margin-top: 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Columns */
+.footer-col h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #f5d76e;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #f5d76e;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e6d6b8;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #e6d6b8;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #f5d76e;
+  padding-left: 5px;
+}
+
+/* Bottom */
+.footer-bottom {
+  display: flex;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  text-align: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #d9c9a5;
+}
+
+
+/* CONTACT LIST */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #e6d6b8;
+  transition: transform 0.3s ease;
+}
+
+.contact-list li:hover {
+  transform: translateX(4px);
+}
+
+/* ICON STYLE */
+.contact-list i {
+  font-size: 15px;
+  color: #f5d76e;
+  min-width: 18px;
+}
+
+/* TEXT */
+.contact-list span {
+  line-height: 1.6;
+}
+
+
+
+/* Footer Animation */
+
+
+@keyframes sweep {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes footerFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from { opacity:0; transform: translateY(60px);}
+  to { opacity:1; transform: translateY(0);}
+}
+
+@media (min-width: 300px) and (max-width: 800px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 12px 20px;
+    text-align: center;
+  }
+
+  .navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .navbar nav a {
+    margin: 6px 10px;
+    font-size: 13px;
+  }
+
+  /* PAYMENT CARD */
+  .payment-wrapper {
+    padding: 20px;
+  }
+
+  .payment-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .payment-card h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .payment-card input {
+    padding: 12px;
+    margin-bottom: 14px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-gold {
+    padding: 12px;
+    font-size: 14px;
+  }
+  
+  
+  .hotel-footer {
+    padding: 40px 20px 25px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-col h3 {
+    font-size: 20px;
+  }
+
+  .footer-col h4 {
+    font-size: 15px;
+  }
+
+  .footer-col p,
+  .footer-col ul li {
+    font-size: 13px;
+  }
+
+  .footer-col ul li a:hover {
+    padding-left: 0;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+
+    .contact-list li {
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .contact-list i {
+    font-size: 14px;
+  }
+}

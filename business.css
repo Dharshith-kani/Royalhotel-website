@@ -1,0 +1,435 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Poppins", sans-serif;
+    background: hsl(0, 0%, 100%);
+    color: #3A2A22;
+  }
+
+  body{
+  overflow-x: hidden;
+}
+
+
+
+/* NAVBAR */
+.navbar {
+    height: 70px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Poppins", sans-serif;
+    padding: 0 80px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    animation: fadeUp 0.8s ease-out; 
+    top: 0; 
+    left: 0;
+    right: 0;
+    z-index: 10; 
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo span {
+    margin-left: 5px;
+}
+
+.navbar nav a {
+    font-family: "Poppins", sans-serif;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #444;
+}
+
+.navbar nav a:hover {
+    color: #f5b400;
+}
+
+.upper-image img{
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    display: block;
+     animation: zoomIn 1.2s ease-out;
+  
+
+}
+
+
+/* Section */
+.services-section {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.services-section h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  font-size: 16px;
+  color: #6d5c4a;
+}
+
+
+/* HERO SECTION */
+.business-hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945") center/cover;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* MAIN SECTION */
+.business-section {
+    padding: 60px 8%;
+}
+
+/* GRID */
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.amenity-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.amenity-card:hover {
+    transform: translateY(-6px);
+}
+
+/* IMAGE */
+.amenity-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #8b6f3d;
+}
+
+.card-content p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ICON ONLY CARDS */
+.icon-only {
+    padding: 30px;
+}
+
+.icon-only h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #8b6f3d;
+}
+
+.icon-only p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+  /* FOOTER */
+
+
+.hotel-footer {
+  background: linear-gradient(180deg, #2b140d, #965743);
+  color: #e6d6b8;
+  padding: 20px 10% 30px;
+  margin-top: 40px;
+  animation: footerFade 1s ease;
+     margin-top: 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Columns */
+.footer-col h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #f5d76e;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #f5d76e;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e6d6b8;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #e6d6b8;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #f5d76e;
+  padding-left: 5px;
+}
+
+/* Bottom */
+.footer-bottom {
+  display: flex;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  text-align: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #d9c9a5;
+}
+
+
+/* CONTACT LIST */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #e6d6b8;
+  transition: transform 0.3s ease;
+}
+
+.contact-list li:hover {
+  transform: translateX(4px);
+}
+
+/* ICON STYLE */
+.contact-list i {
+  font-size: 15px;
+  color: #f5d76e;
+  min-width: 18px;
+}
+
+/* TEXT */
+.contact-list span {
+  line-height: 1.6;
+}
+
+
+
+/* Footer Animation */
+@keyframes footerFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+@media (min-width: 300px) and (max-width: 800px) {
+
+  /* Navbar */
+ .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 12px 20px;
+    text-align: center;
+  }
+
+  .navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .navbar nav a {
+    margin: 6px 10px;
+    font-size: 13px;
+  }
+
+  /* TOP IMAGE */
+  .upper-image img {
+    height: 300px;
+  }
+
+  /* Hero Section */
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  /* Services Section */
+  .services-section h1 {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  /* Grid Layout */
+  .amenities-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Card Content */
+  .card-content h3,
+  .icon-only h3 {
+    font-size: 18px;
+  }
+
+  .card-content p,
+  .icon-only p {
+    font-size: 14px;
+  }
+
+  /* Business Section Padding */
+  .business-section {
+    padding: 40px 5%;
+  }
+
+ 
+  
+  .hotel-footer {
+    padding: 40px 20px 25px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-col h3 {
+    font-size: 20px;
+  }
+
+  .footer-col h4 {
+    font-size: 15px;
+  }
+
+  .footer-col p,
+  .footer-col ul li {
+    font-size: 13px;
+  }
+
+  .footer-col ul li a:hover {
+    padding-left: 0;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+
+    .contact-list li {
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .contact-list i {
+    font-size: 14px;
+  }
+}

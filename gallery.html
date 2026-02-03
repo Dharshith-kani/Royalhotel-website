@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Hotel</title>
+
+  <link rel="stylesheet" href="./gallery.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <span>ROYAL HOTEL</span>
+    </div>
+
+    <nav>
+      <a class="active" href="./index.html">MAIN PAGE</a>
+      <a class="active" href="./home.html">HOME</a>
+      <a href="./room.html">ROOMS</a>
+      <a href="./Amenities.html">AMENITIES</a>
+      <a href="./about .html">ABOUT US</a>
+      <a href="./offers.html">OFFERS & DEALS</a>
+      <a href="./bookroom.html">BOOK ROOM</a>
+    </nav>
+  </header>
+
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero">
+    <div class="hero-overlay">
+      <h1>Experience Timeless Luxury</h1>
+      <a href="#gallery" class="btn-gold">View Gallery</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery-section">
+
+    <h2 class="section-title">Gallery</h2>
+
+    <!-- FILTER INPUTS -->
+    <input type="radio" name="filter" id="all" checked>
+    <input type="radio" name="filter" id="rooms">
+    <input type="radio" name="filter" id="lobby">
+    <input type="radio" name="filter" id="pool">
+
+    <div class="filters">
+      <label for="all">All</label>
+      <label for="rooms">Rooms</label>
+      <label for="lobby">Lobby</label>
+      <label for="pool">Pool</label>
+    </div>
+
+
+    <div class="gallery-grid">
+
+      <!-- ROOM -->
+      <a href="#img1" class="gallery-item rooms">
+        <img src="./img/40.jpg" alt="Luxury Room">
+        <div class="overlay">
+          <h3>Luxury Room</h3>
+          <span>Spacious & Elegant</span>
+        </div>
+      </a>
+
+      <!-- LOBBY -->
+      <a href="#img2" class="gallery-item lobby">
+        <img src="./img/41.jpg" alt="Lobby">
+        <div class="overlay">
+          <h3>Grand Lobby</h3>
+          <span>Warm Welcome Space</span>
+        </div>
+      </a>
+
+      <!-- RESTAURANT (show in all only) -->
+      <a href="#img3" class="gallery-item">
+        <img src="./img/42.jpg" alt="Restaurant">
+        <div class="overlay">
+          <h3>Restaurant</h3>
+          <span>Fine Dining Experience</span>
+        </div>
+      </a>
+
+      <!-- POOL -->
+      <a href="#img4" class="gallery-item pool">
+        <img src="./img/43.jpg" alt="Pool">
+        <div class="overlay">
+          <h3>Swimming Pool</h3>
+          <span>Relax & Refresh</span>
+        </div>
+      </a>
+
+    </div>
+
+
+  </section>
+
+  <!-- inner image -->
+  <div class="lightbox" id="img1"><img src="./img/40.jpg"><a href="#" class="close"> × </a></div>
+  <div class="lightbox" id="img2"><img src="./img/41.jpg"><a href="#" class="close">×</a></div>
+  <div class="lightbox" id="img3"><img src="./img/42.jpg"><a href="#" class="close">×</a></div>
+  <div class="lightbox" id="img4"><img src="./img/43.jpg"><a href="#" class="close">×</a></div>
+  <div class="lightbox" id="img5"><img src="./img/44.jpg"><a href="#" class="close">×</a></div>
+
+
+  <section id="video-gallery" class="video-gallery">
+
+    <h2 class="section-title">Hotel Experience and Make A View On It</h2>
+
+    <div class="video-grid">
+
+      <!-- VIDEO 1 -->
+      <a href="#video1" class="video-card">
+        <img src="./img/40.jpg" alt="">
+        <div class="video-overlay">
+          <span>▶</span>
+          <p>Luxury Rooms</p>
+        </div>
+      </a>
+
+      <!-- VIDEO 2 -->
+      <a href="#video2" class="video-card">
+        <img src="./img/41.jpg" alt="">
+        <div class="video-overlay">
+          <span>▶</span>
+          <p>Grand Lobby</p>
+        </div>
+      </a>
+
+      <!-- VIDEO 3 -->
+      <a href="#video3" class="video-card">
+        <img src="./img/43.jpg" alt="">
+        <div class="video-overlay">
+          <span>▶</span>
+          <p>Infinity Pool</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FULL VIDEOS -->
+  <div id="video1" class="video-lightbox">
+    <a href="#video-gallery" class="close">×</a>
+    <video controlsoff autoplay muted loop>
+      <source src="./video/1.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div id="video2" class="video-lightbox">
+    <a href="#video-gallery" class="close">×</a>
+    <video controlsoff muted loop autoplay>
+      <source src="./video/2.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div id="video3" class="video-lightbox">
+    <a href="#video-gallery" class="close">×</a>
+    <video controlsoff muted loop autoplay>
+      <source src="./video/3.mp4" type="video/mp4">
+    </video>
+  </div>
+  
+<!-- FOOTER  -->
+   
+<footer class="hotel-footer">
+
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-col brand">
+      <h3>ROYAL HOTEL</h3>
+      <p>
+        Experience refined luxury, timeless comfort, and thoughtful hospitality
+        designed to make every stay unforgettable.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="./home.html">Home</a></li>
+        <li><a href="./room.html">Rooms</a></li>
+        <li><a href="./Amenities.html">Amenities</a></li>
+        <li><a href="./offers.html">Offers</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info (NO EMAIL) -->
+
+<ul class="contact-list">
+   <h4>Contact</h4>
+  <li>
+    <i class="fa-solid fa-location-pin"></i>
+    <span>Luxury Street, City Center</span>
+  </li>
+  <li>
+    <i class="fa-solid fa-phone"></i>
+    <span>+91 98765 43210</span>
+  </li>
+  <li>
+    <i class="fa-solid fa-clock"></i>
+    <span>24/7 Front Desk</span>
+  </li>
+</ul>
+
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Royal Hotel. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+</body>
+
+</html>

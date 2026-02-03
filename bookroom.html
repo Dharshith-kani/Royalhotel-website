@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirm Booking | Royal Hotel</title>
+
+  <link rel="stylesheet" href="./bookroom.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo"><span>ROYAL HOTEL</span></div>
+    <nav>
+      <a href="./index.html">MAIN PAGE</a>
+      <a href="./home.html">HOME</a>
+      <a href="./room.html">ROOMS</a>
+      <a href="./Amenities.html">AMENITIES</a>
+      <a href="./about.html">ABOUT US</a>
+      <a href="./gallery.html">GALLERY</a>
+      <a href="./offers.html">OFFERS</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="booking-hero">
+    <h1>Confirm Your Stay</h1>
+    <p>Luxury begins with a seamless booking</p>
+  </section>
+
+  <!-- BOOKING + PAYMENT -->
+  <section class="booking-box">
+
+    <h2>Guest Details</h2>
+
+    <form action="./confirmation.html">
+
+      <!-- Full Name -->
+      <div class="input-group">
+        <input type="text" id="fullName" name="fullName" required>
+        <label for="fullName">Full Name</label>
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <input type="email" id="email" name="email" required>
+        <label for="email">Email Address</label>
+      </div>
+
+      <!-- Check-in & Check-out -->
+      <div class="input-row">
+        <div class="input-group">
+          <input type="date" id="checkin" name="checkin" required>
+          <label for="checkin">Check-in</label>
+        </div>
+        <div class="input-group">
+          <input type="date" id="checkout" name="checkout" required>
+          <label for="checkout">Check-out</label>
+        </div>
+      </div>
+
+      <!-- Payment Details -->
+      <h2 class="pay-title">Payment Details</h2>
+
+      <div class="input-group card-animate">
+        <input type="text" id="cardNumber" name="cardNumber" maxlength="19" placeholder="1234 5678 9012 3456" required>
+        <label for="cardNumber">Card Number</label>
+      </div>
+
+      <div class="input-group card-animate">
+        <input type="text" id="cardHolder" name="cardHolder" required>
+        <label for="cardHolder">Card Holder Name</label>
+      </div>
+
+      <div class="input-row">
+        <div class="input-group card-animate">
+          <input type="text" id="expiry" name="expiry" maxlength="5" placeholder="MM/YY" required>
+          <label for="expiry">Expiry</label>
+        </div>
+        <div class="input-group card-animate">
+          <input type="password" id="cvv" name="cvv" maxlength="3" required>
+          <label for="cvv">CVV</label>
+        </div>
+      </div>
+
+      
+  <!-- PAYMENT METHOD -->
+<h2 class="pay-title">Payment Method</h2>
+
+<div class="payment-methods">
+
+  <label class="pay-option">
+    <input type="radio" name="payment" checked>
+    <span class="custom-radio"></span>
+    <div class="pay-info">
+      <strong>Credit / Debit Card</strong>
+      <small>Visa, MasterCard, Amex</small>
+    </div>
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="payment">
+    <span class="custom-radio"></span>
+    <div class="pay-info">
+      <strong>UPI Payment</strong>
+      <small>Google Pay, PhonePe, Paytm</small>
+    </div>
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="payment">
+    <span class="custom-radio"></span>
+    <div class="pay-info">
+      <strong>Net Banking</strong>
+      <small>All major banks supported</small>
+    </div>
+  </label>
+
+</div>
+
+  <button class="btn-gold" >
+    <a href="./payment.html">COMPLETE PAYMENT</a></button>
+    </form>
+
+  </section>
+
+
+
+
+
+
+<!-- FOOTER  -->
+ 
+
+<footer class="hotel-footer">
+
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-col brand">
+      <h3>ROYAL HOTEL</h3>
+      <p>
+        Experience refined luxury, timeless comfort, and thoughtful hospitality
+        designed to make every stay unforgettable.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="./home.html">Home</a></li>
+        <li><a href="./room.html">Rooms</a></li>
+        <li><a href="./Amenities.html">Amenities</a></li>
+        <li><a href="./offers.html">Offers</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info (NO EMAIL) -->
+
+<ul class="contact-list">
+   <h4>Contact</h4>
+  <li>
+    <i class="fa-solid fa-location-pin"></i>
+    <span>Luxury Street, City Center</span>
+  </li>
+  <li>
+    <i class="fa-solid fa-phone"></i>
+    <span>+91 98765 43210</span>
+  </li>
+  <li>
+    <i class="fa-solid fa-clock"></i>
+    <span>24/7 Front Desk</span>
+  </li>
+</ul>
+
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Royal Hotel. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+
+
+</body>
+</html>

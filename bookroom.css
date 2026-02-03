@@ -1,0 +1,501 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  color: #3A2A22;
+  padding-top: 70px;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.navbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, #dedbdb, transparent);
+  transform: translateX(-100%);
+  animation: sweep 2.2s ease forwards;
+}
+.navbar nav a {
+  margin-left: 22px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #444;
+}
+
+.navbar nav a:hover {
+  color: #f5b400;
+}
+
+/* HERO */
+.booking-hero {
+  height: 300px;
+  background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.booking-hero h1 {
+  font-size: 44px;
+  color: #f5d76e;
+  animation: fadeDown 1s ease;
+}
+
+.booking-hero p {
+  color: #fff;
+  margin-top: 8px;
+}
+
+/* BOOKING BOX */
+.booking-box {
+  max-width: 520px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0,0,0,.15);
+  animation: scaleIn 1s ease;
+  background: #fff;
+}
+
+/* INPUTS WITH FLOATING LABELS */
+.input-group {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group label {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: #777;
+  pointer-events: none;
+  transition: 0.3s ease;
+  background: #fff;
+  padding: 0 6px;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -8px;
+  font-size: 11px;
+  color: #b69c47;
+}
+
+/* INPUT ROW */
+.input-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* PAYMENT ANIMATION */
+.card-animate {
+  animation: slideGlow 0.8s ease forwards;
+}
+
+@keyframes slideGlow {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* BUTTON */
+.btn-gold {
+  width: 100%;
+  padding: 14px;
+  border-radius: 40px;
+  border: none;
+  background: linear-gradient(135deg,#b69c47,#f5d76e);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.3);
+}
+
+.btn-gold a{
+  text-decoration: none;
+  color: black;
+}
+
+
+/* PAYMENT METHOD */
+.pay-title {
+  margin: 25px 0 15px;
+  font-size: 20px;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.pay-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.pay-option:hover {
+  border-color: #f5d76e;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+/* Hide radio */
+.pay-option input {
+  display: none;
+}
+
+/* Custom radio */
+.custom-radio {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #b69c47;
+  position: relative;
+}
+
+.custom-radio::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(135deg,#b69c47,#f5d76e);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: 0.3s ease;
+}
+
+/* Active state */
+.pay-option input:checked + .custom-radio::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.pay-option input:checked ~ .pay-info strong {
+  color: #b69c47;
+}
+
+/* Payment text */
+.pay-info strong {
+  font-size: 14px;
+}
+
+.pay-info small {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
+/* Subtle slide animation */
+.pay-option {
+  animation: fadeSlide 0.6s ease forwards;
+}
+
+
+
+  /* FOOTER */
+
+
+.hotel-footer {
+  background: linear-gradient(180deg, #2b140d, #965743);
+  color: #e6d6b8;
+  padding: 20px 10% 30px;
+  margin-top: 40px;
+  animation: footerFade 1s ease;
+     margin-top: 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Columns */
+.footer-col h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #f5d76e;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #f5d76e;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e6d6b8;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #e6d6b8;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #f5d76e;
+  padding-left: 5px;
+}
+
+/* Bottom */
+.footer-bottom {
+  display: flex;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  text-align: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #d9c9a5;
+}
+
+
+/* CONTACT LIST */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #e6d6b8;
+  transition: transform 0.3s ease;
+}
+
+.contact-list li:hover {
+  transform: translateX(4px);
+}
+
+/* ICON STYLE */
+.contact-list i {
+  font-size: 15px;
+  color: #f5d76e;
+  min-width: 18px;
+}
+
+/* TEXT */
+.contact-list span {
+  line-height: 1.6;
+}
+
+
+
+/* Animation */
+@keyframes footerFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sweep {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+  from { opacity:0; transform: translateY(-40px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity:0; transform: scale(.9); }
+  to { opacity:1; transform: scale(1); }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width:800px) {
+  .navbar {
+    flex-direction: column;
+    padding: 12px 20px;
+    height: auto;
+  }
+
+  .navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .navbar nav a {
+    margin: 6px 10px;
+    font-size: 13px;
+  }
+
+  .booking-hero {
+    height: 200px;
+    padding: 0 20px;
+  }
+
+  .booking-hero h1 {
+    font-size: 28px;
+  }
+
+  .booking-box {
+    width: 90%;
+    padding: 25px;
+    margin: 50px auto;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-group input {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .input-group label {
+    font-size: 12px;
+  }
+
+  .btn-gold {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .pay-title {
+    font-size: 18px;
+  }
+
+  .pay-option {
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .pay-info strong {
+    font-size: 13px;
+  }
+
+  .pay-info small {
+    font-size: 11px;
+  }
+
+  .custom-radio {
+    width: 16px;
+    height: 16px;
+  }
+
+  
+  
+  .hotel-footer {
+    padding: 40px 20px 25px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-col h3 {
+    font-size: 20px;
+  }
+
+  .footer-col h4 {
+    font-size: 15px;
+  }
+
+  .footer-col p,
+  .footer-col ul li {
+    font-size: 13px;
+  }
+
+  .footer-col ul li a:hover {
+    padding-left: 0;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+
+    .contact-list li {
+    justify-content: center;
+    font-size: 13px;
+  }
+
+  .contact-list i {
+    font-size: 14px;
+  }
+
+
+}
